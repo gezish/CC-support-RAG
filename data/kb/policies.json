@@ -1,0 +1,10 @@
+[
+    {
+        "title": "Account Security Policy",
+        "content": "Users must enable two-factor authentication (2FA) to access enterprise features. Passwords must be updated every 90 days. Accounts with 5 failed login attempts will be temporarily locked for 15 minutes."
+    },
+    {
+        "title": "Service Level Agreement (SLA)",
+        "content": "Priority 1 (Critical) tickets must be resolved within 4 hours. Priority 2 (High) tickets must be resolved within 24 hours. Priority 3 (Medium) tickets must be resolved within 3 business days. Priority 4 (Low) tickets must be resolved within 5 business days."
+    }
+]

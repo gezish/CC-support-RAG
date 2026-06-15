@@ -1,0 +1,22 @@
+[
+    {
+        "question": "How do I reset my password?",
+        "answer": "Go to the login page.\nClick on 'Forgot Password' link.\nEnter your registered email address.\nClick the link sent to your email to set a new password."
+    },
+    {
+        "question": "My account is locked. How do I unlock it?",
+        "answer": "Wait 15 minutes for the automatic unlock period to expire.\nEnsure you remember the correct password before typing again.\nIf it remains locked, contact secure-admin@company.com to request a manual password reset link."
+    },
+    {
+        "question": "What is the return policy?",
+        "answer": "Items can be returned within 30 days of purchase.\nEnsure items are in original condition with tags and receipts.\nBring the items to any local branch or mail them to our central warehouse."
+    },
+    {
+        "question": "How long does a refund take to process?",
+        "answer": "Refunds are processed within 3-5 business days after receiving the returned items.\nDepending on your bank, it may take 2-10 business days to appear on your account statement."
+    },
+    {
+        "question": "How can I contact customer support?",
+        "answer": "Email us at support@company.com.\nCall our hotline at +251-11-663-8000.\nOur support team is available 24/7."
+    }
+]
